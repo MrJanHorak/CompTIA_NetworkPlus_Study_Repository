@@ -160,4 +160,4 @@ This models a Zero Trust approach: "deny by default, allow only explicitly appro
 
 ---
 
-Previous: [Lab 05 — Wireless AP Configuration](Lab_05_Wireless_AP_Configuration.md)
+Previous: [Lab 05 — Wireless AP Configuration](Lab_05_Wireless_AP_Configuration.md) | Back: [Labs README](README.md)

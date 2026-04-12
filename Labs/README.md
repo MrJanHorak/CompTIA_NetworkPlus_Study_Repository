@@ -35,6 +35,7 @@
 | [Lab 04](Lab_04_CLI_Diagnostic_Drills.md)         | CLI Diagnostic Drills           | Domain 5 — Troubleshooting  | 60–90 min      |
 | [Lab 05](Lab_05_Wireless_AP_Configuration.md)     | Wireless AP Configuration       | Domain 2 — Wireless         | 45–60 min      |
 | [Lab 06](Lab_06_Security_ACL_and_Segmentation.md) | Security ACL and Segmentation   | Domain 4 — Security         | 60–90 min      |
+| [Lab 07](Lab_07_SNMP_Monitoring.md)               | SNMP Monitoring                 | Domain 3 — Operations       | 45–60 min      |
 
 ---
 
@@ -46,6 +47,7 @@
 | 1.5 — Network Services (DHCP, DNS)   | Lab 03                          |
 | 2.2 — Switching Technologies (VLANs) | Lab 02                          |
 | 2.3 — Wireless Standards             | Lab 05                          |
+| 3.1 — Network Monitoring (SNMP)      | Lab 07                          |
 | 4.2 — Threat Mitigation              | Lab 06                          |
 | 4.3 — Secure Network Architectures   | Lab 06                          |
 | 5.1 — Troubleshooting Methodology    | Lab 04                          |
@@ -70,8 +72,8 @@ Work through labs aligned to your current study phase, as suggested in the [60-D
 - **Day 1 (always):** Lab 01 — Get your environment set up
 - **Phase 2 completion (Day 30):** Lab 02 — VLANs
 - **Phase 3 completion (Day 45):** Lab 03 — DHCP/DNS
-- **Phase 4 (Days 53–54):** Lab 04 and Lab 05
-- **Phase 5 (Days 55–57):** Lab 06
+- **Phase 4 (Days 53–55):** Lab 04, Lab 05, and Lab 06
+- **Phase 5 (Days 56–60):** Final review and exam simulation
 
 ---
 

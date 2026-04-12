@@ -192,7 +192,7 @@ Practice exams are a **tool**, not just a measurement. Use them actively:
 | Days 1–15  | Domain 1 — Networking Fundamentals    | OSI model, IPv4/IPv6, subnetting, protocols  |
 | Days 16–30 | Domain 2 — Network Implementations    | Routing, switching, VLANs, wireless, cabling |
 | Days 31–45 | Domains 3 & 4 — Operations & Security | Monitoring, BC/DR, VPN, threats, ZTA/SASE    |
-| Days 46–55 | Domain 5 — Troubleshooting + Labs     | CLI tools, scenarios; complete all 5 labs    |
+| Days 46–55 | Domain 5 — Troubleshooting + Labs     | CLI tools, scenarios; complete all 6 labs    |
 | Days 56–60 | Full mock exams + PBQ simulations     | Target 85%+; PBQ practice; final review      |
 
 → See the full [60-Day Study Plan](60_Day_Study_Plan.md) for a day-by-day breakdown.

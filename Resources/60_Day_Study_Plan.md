@@ -74,15 +74,15 @@ Target: Solve any /25 through /30 problem in under 2 minutes by Day 15.
 
 **Goal:** Master diagnostic tools, apply the methodology to complex scenarios, and complete hands-on labs.
 
-| Days  | Topics                         | Activities                                                                                                                   |
-| ----- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| 46–47 | Troubleshooting Methodology    | Read [5.1 Methodology](../Domain_5_Network_Troubleshooting/5.1_Troubleshooting_Methodology.md); recite all 7 steps           |
-| 48–49 | CLI Diagnostic Tools (Windows) | Read [5.2 CLI Tools](../Domain_5_Network_Troubleshooting/5.2_CLI_Diagnostic_Tools.md); run every command in a real terminal  |
-| 50    | CLI Tools (Linux + Cisco IOS)  | Practice `traceroute`, `dig`, `ip addr` on Linux; Cisco `show` commands                                                      |
-| 51–52 | Troubleshooting Scenarios      | Read [5.3 Scenarios](../Domain_5_Network_Troubleshooting/5.3_Troubleshooting_Scenarios.md); work through all practice drills |
-| 53    | Lab 04                         | Complete [Lab 04: CLI Diagnostic Drills](../Labs/Lab_04_CLI_Diagnostic_Drills.md)                                            |
-| 54    | Lab 05                         | Complete [Lab 05: Wireless AP Configuration](../Labs/Lab_05_Wireless_AP_Configuration.md)                                    |
-| 55    | Full Domain 5 Review           | Timed 30-question troubleshooting-focused quiz                                                                               |
+| Days  | Topics                         | Activities                                                                                                                                                             |
+| ----- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 46–47 | Troubleshooting Methodology    | Read [5.1 Methodology](../Domain_5_Network_Troubleshooting/5.1_Troubleshooting_Methodology.md); recite all 7 steps                                                     |
+| 48–49 | CLI Diagnostic Tools (Windows) | Read [5.2 CLI Tools](../Domain_5_Network_Troubleshooting/5.2_CLI_Diagnostic_Tools.md); run every command in a real terminal                                            |
+| 50    | CLI Tools (Linux + Cisco IOS)  | Practice `traceroute`, `dig`, `ip addr` on Linux; Cisco `show` commands                                                                                                |
+| 51–52 | Troubleshooting Scenarios      | Read [5.3 Scenarios](../Domain_5_Network_Troubleshooting/5.3_Troubleshooting_Scenarios.md); work through all practice drills                                           |
+| 53    | Lab 04                         | Complete [Lab 04: CLI Diagnostic Drills](../Labs/Lab_04_CLI_Diagnostic_Drills.md)                                                                                      |
+| 54    | Lab 05                         | Complete [Lab 05: Wireless AP Configuration](../Labs/Lab_05_Wireless_AP_Configuration.md)                                                                              |
+| 55    | Lab 06 + Full Domain 5 Review  | Complete [Lab 06: Security ACL and Segmentation](../Labs/Lab_06_Security_ACL_and_Segmentation.md), then take a timed 30-question troubleshooting/security-focused quiz |
 
 ---
 

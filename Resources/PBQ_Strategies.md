@@ -195,6 +195,97 @@ When you are unsure during a PBQ, work backwards:
 - **Read every scenario twice** — many PBQs contain the answer embedded in the setup
 - **Time check at the 45-minute mark** — if more than 45 questions remain, increase pace on MC
 
+## Sample Practice PBQs
+
+Work through each scenario below as if you were in the exam. Try to answer before reading the solution.
+
+---
+
+### Sample PBQ 1 — CLI Diagnostic (Domain 5)
+
+**Scenario:** You are logged into a Windows workstation. A user reports they cannot reach `fileserver.corp.local` but can reach `8.8.8.8` by IP address. You have terminal access.
+
+**Task:** Identify the fault and the command that confirms it.
+
+<details>
+<summary>▶ Show Walkthrough</summary>
+
+**Step 1 — Confirm IP connectivity works:**
+```
+ping 8.8.8.8          ← Succeeds → Layer 3 routing is fine
+```
+
+**Step 2 — Test name resolution:**
+```
+nslookup fileserver.corp.local
+```
+Expected failure: timeout or "server can't find fileserver.corp.local"
+
+**Step 3 — Check what DNS server is configured:**
+```
+ipconfig /all          ← Look at "DNS Servers" field
+```
+
+**Root cause:** The workstation is pointed at a public DNS server (e.g., 8.8.8.8) instead of the internal corporate DNS server. Public DNS cannot resolve internal hostnames.
+
+**Fix:** Set the DNS server to the internal server IP (e.g., `192.168.1.10`).
+
+**Key concept tested:** DNS resolution, `nslookup`, `ipconfig /all`, split-horizon DNS.
+</details>
+
+---
+
+### Sample PBQ 2 — Firewall Rule Analysis (Domain 4)
+
+**Scenario:** Review the ACL below and answer: *Can a host at `10.10.1.50` reach a web server at `172.16.5.10` on TCP port 443?*
+
+| Rule # | Source         | Destination    | Port     | Action |
+| ------ | -------------- | -------------- | -------- | ------ |
+| 10     | 10.10.1.0/24   | 172.16.5.0/24  | TCP 80   | PERMIT |
+| 20     | 10.10.2.0/24   | any            | any      | DENY   |
+| 30     | any            | 172.16.5.10/32 | TCP 443  | PERMIT |
+| 40     | any            | any            | any      | DENY   |
+
+<details>
+<summary>▶ Show Walkthrough</summary>
+
+Trace the packet through each rule in order:
+
+- **Rule 10:** Source `10.10.1.50` is in `10.10.1.0/24` ✓ — but port is TCP 80, not 443. **No match.**
+- **Rule 20:** Source `10.10.1.50` is NOT in `10.10.2.0/24`. **No match.**
+- **Rule 30:** Source is `any` ✓, destination `172.16.5.10` ✓, port TCP 443 ✓. **PERMIT — match!**
+
+**Answer:** Yes, the traffic is permitted by Rule 30.
+
+**Key concept tested:** Top-down ACL evaluation, first-match wins, implicit deny at Rule 40.
+</details>
+
+---
+
+### Sample PBQ 3 — WAP Configuration Screen (Domain 2)
+
+**Scenario:** You are configuring a corporate wireless AP through its web GUI. The requirements are:
+- Staff network must use individual credentials (not a shared password)
+- Guest network must be isolated from the internal LAN
+- The strongest available encryption must be selected
+- 5 GHz band only to reduce interference
+
+**Task:** Select the correct settings for each field.
+
+<details>
+<summary>▶ Show Walkthrough</summary>
+
+| Field              | Correct Setting          | Why                                                              |
+| ------------------ | ------------------------ | ---------------------------------------------------------------- |
+| Security mode      | **WPA3-Enterprise**      | Enterprise mode uses 802.1X / individual credentials, not PSK   |
+| Encryption         | **AES-GCMP**             | AES-GCMP is the WPA3 cipher; stronger than WPA2's AES-CCMP      |
+| Frequency band     | **5 GHz only**           | Less interference; more non-overlapping channels than 2.4 GHz   |
+| Guest network VLAN | **Separate VLAN / isolated** | Prevents guest traffic from reaching internal resources      |
+| WPS                | **Disabled**             | WPS has known PIN brute-force vulnerability                      |
+
+**Key concept tested:** WPA3-Enterprise vs Personal, AES-GCMP, band selection, guest VLAN isolation.
+</details>
+
 ---
 
 Previous: [60-Day Study Plan](60_Day_Study_Plan.md) | Next: [Flashcards Guide](Flashcards/README.md)

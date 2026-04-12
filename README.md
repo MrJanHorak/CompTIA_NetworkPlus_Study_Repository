@@ -274,6 +274,7 @@ Quick-reference documents designed for rapid review sessions and last-minute cra
 | [Lab 04: CLI Diagnostics](Labs/Lab_04_CLI_Diagnostic_Drills.md)                     | ping, tracert, netstat, arp, ipconfig, nslookup                  | Any OS terminal                 |
 | [Lab 05: Wireless AP Config](Labs/Lab_05_Wireless_AP_Configuration.md)              | SSID, WPA3, channel selection, AP hardening                      | Cisco Packet Tracer             |
 | [Lab 06: Security ACL & Segmentation](Labs/Lab_06_Security_ACL_and_Segmentation.md) | Standard/extended ACLs, segmentation validation, least privilege | Cisco Packet Tracer             |
+| [Lab 07: SNMP Monitoring](Labs/Lab_07_SNMP_Monitoring.md)                           | SNMPv2c/v3 config, traps, MIB walk, NMS concepts                 | Cisco Packet Tracer             |
 
 ---
 
