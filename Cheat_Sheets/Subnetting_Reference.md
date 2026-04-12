@@ -69,10 +69,10 @@ Quick conversions:
 
 ## Private IPv4 Ranges (RFC 1918)
 
-| Class | Range                         | CIDR | Host Guidance |
-| ----- | ----------------------------- | ---- | ------------- |
-| A     | 10.0.0.0 – 10.255.255.255     | /8   | 16,777,214 usable in the full /8 block |
-| B     | 172.16.0.0 – 172.31.255.255   | /12  | 1,048,574 usable in the full /12 block |
+| Class | Range                         | CIDR | Host Guidance                                                     |
+| ----- | ----------------------------- | ---- | ----------------------------------------------------------------- |
+| A     | 10.0.0.0 – 10.255.255.255     | /8   | 16,777,214 usable in the full /8 block                            |
+| B     | 172.16.0.0 – 172.31.255.255   | /12  | 1,048,574 usable in the full /12 block                            |
 | C     | 192.168.0.0 – 192.168.255.255 | /16  | Usually subnetted as many /24 networks (254 usable hosts per /24) |
 
 ---

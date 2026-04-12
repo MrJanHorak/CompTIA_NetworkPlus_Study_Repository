@@ -56,38 +56,38 @@ Start
 
 ## Symptom-to-Cause Quick Table
 
-| Symptom | Likely Cause | First Checks | Common Fix |
-| --- | --- | --- | --- |
-| `169.254.x.x` address | DHCP unreachable or scope exhausted | `ipconfig /all`, DHCP pool, relay settings | Restore DHCP path, expand scope, renew lease |
-| Can ping gateway but not internet | Default route/NAT/ISP issue | Edge route table, NAT translations, WAN status | Add/fix default route, restore NAT, contact ISP |
-| Can ping public IP but not hostname | DNS failure | DNS server in DHCP, `nslookup`, service status | Correct DNS server, restart DNS, flush cache |
-| One VLAN cannot reach another | Inter-VLAN routing or ACL block | SVI status, trunk VLAN allow-list, ACL counters | Fix trunk/SVI, permit required traffic |
-| Intermittent packet loss | Duplex mismatch, bad cable, RF noise | Interface errors, CRC, channel overlap | Match speed/duplex, replace cable, adjust channel |
-| Slow network at peak hours | Congestion or QoS mismatch | Utilization graphs, queue drops, top talkers | Apply QoS, increase bandwidth, segment traffic |
+| Symptom                             | Likely Cause                         | First Checks                                    | Common Fix                                        |
+| ----------------------------------- | ------------------------------------ | ----------------------------------------------- | ------------------------------------------------- |
+| `169.254.x.x` address               | DHCP unreachable or scope exhausted  | `ipconfig /all`, DHCP pool, relay settings      | Restore DHCP path, expand scope, renew lease      |
+| Can ping gateway but not internet   | Default route/NAT/ISP issue          | Edge route table, NAT translations, WAN status  | Add/fix default route, restore NAT, contact ISP   |
+| Can ping public IP but not hostname | DNS failure                          | DNS server in DHCP, `nslookup`, service status  | Correct DNS server, restart DNS, flush cache      |
+| One VLAN cannot reach another       | Inter-VLAN routing or ACL block      | SVI status, trunk VLAN allow-list, ACL counters | Fix trunk/SVI, permit required traffic            |
+| Intermittent packet loss            | Duplex mismatch, bad cable, RF noise | Interface errors, CRC, channel overlap          | Match speed/duplex, replace cable, adjust channel |
+| Slow network at peak hours          | Congestion or QoS mismatch           | Utilization graphs, queue drops, top talkers    | Apply QoS, increase bandwidth, segment traffic    |
 
 ---
 
 ## Layered Diagnostic Map
 
-| Layer | Typical Failure | Tooling |
-| --- | --- | --- |
-| Layer 1 | No link, damaged cable, wrong transceiver | Link LEDs, cable tester, `show interfaces` |
-| Layer 2 | VLAN mismatch, MAC flapping, STP block | `show vlan`, `show mac address-table`, `show spanning-tree` |
-| Layer 3 | Bad mask/gateway, missing route, ACL deny | `ipconfig`, `route print`, `show ip route`, `tracert` |
-| Layer 4 | Port blocked, stateful inspection drop | `netstat`, firewall logs, `nmap` |
-| Layer 7 | DNS/app auth/proxy problems | `nslookup`, application logs, browser/curl tests |
+| Layer   | Typical Failure                           | Tooling                                                     |
+| ------- | ----------------------------------------- | ----------------------------------------------------------- |
+| Layer 1 | No link, damaged cable, wrong transceiver | Link LEDs, cable tester, `show interfaces`                  |
+| Layer 2 | VLAN mismatch, MAC flapping, STP block    | `show vlan`, `show mac address-table`, `show spanning-tree` |
+| Layer 3 | Bad mask/gateway, missing route, ACL deny | `ipconfig`, `route print`, `show ip route`, `tracert`       |
+| Layer 4 | Port blocked, stateful inspection drop    | `netstat`, firewall logs, `nmap`                            |
+| Layer 7 | DNS/app auth/proxy problems               | `nslookup`, application logs, browser/curl tests            |
 
 ---
 
 ## High-Value Commands by Scenario
 
-| Scenario | Commands |
-| --- | --- |
-| DHCP/APIPA | `ipconfig /all`, `ipconfig /renew`, `show ip dhcp binding` |
-| DNS failure | `nslookup`, `ipconfig /flushdns`, `ipconfig /displaydns` |
-| Routing issue | `tracert`, `pathping`, `route print`, `show ip route` |
-| VLAN/trunk issue | `show vlan brief`, `show interfaces trunk`, `show mac address-table` |
-| ACL/firewall issue | `show access-lists`, firewall rule hit counters, `nmap -p` |
+| Scenario           | Commands                                                             |
+| ------------------ | -------------------------------------------------------------------- |
+| DHCP/APIPA         | `ipconfig /all`, `ipconfig /renew`, `show ip dhcp binding`           |
+| DNS failure        | `nslookup`, `ipconfig /flushdns`, `ipconfig /displaydns`             |
+| Routing issue      | `tracert`, `pathping`, `route print`, `show ip route`                |
+| VLAN/trunk issue   | `show vlan brief`, `show interfaces trunk`, `show mac address-table` |
+| ACL/firewall issue | `show access-lists`, firewall rule hit counters, `nmap -p`           |
 
 ---
 

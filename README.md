@@ -238,16 +238,16 @@ Network+ Resources/
 
 Quick-reference documents designed for rapid review sessions and last-minute cramming.
 
-| Document                                                     | Contents                                                        |
-| ------------------------------------------------------------ | --------------------------------------------------------------- |
-| [OSI Model Reference](Cheat_Sheets/OSI_Model_Reference.md)   | All 7 layers with PDUs, devices, and protocols; mnemonics       |
-| [Ports & Protocols](Cheat_Sheets/Ports_and_Protocols.md)     | All required port numbers grouped by function with memory aids  |
-| [Subnetting Reference](Cheat_Sheets/Subnetting_Reference.md) | Magic Number method, CIDR table, practice problems              |
-| [Wireless Standards](Cheat_Sheets/Wireless_Standards.md)     | 802.11 standards, frequency bands, channels, security protocols |
-| [Cabling Reference](Cheat_Sheets/Cabling_Reference.md)       | T568A/B pinouts, cable categories, fiber types, connectors      |
-| [CLI Commands](Cheat_Sheets/CLI_Commands.md)                 | All testable commands with syntax and diagnostic use cases      |
+| Document                                                                           | Contents                                                         |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [OSI Model Reference](Cheat_Sheets/OSI_Model_Reference.md)                         | All 7 layers with PDUs, devices, and protocols; mnemonics        |
+| [Ports & Protocols](Cheat_Sheets/Ports_and_Protocols.md)                           | All required port numbers grouped by function with memory aids   |
+| [Subnetting Reference](Cheat_Sheets/Subnetting_Reference.md)                       | Magic Number method, CIDR table, practice problems               |
+| [Wireless Standards](Cheat_Sheets/Wireless_Standards.md)                           | 802.11 standards, frequency bands, channels, security protocols  |
+| [Cabling Reference](Cheat_Sheets/Cabling_Reference.md)                             | T568A/B pinouts, cable categories, fiber types, connectors       |
+| [CLI Commands](Cheat_Sheets/CLI_Commands.md)                                       | All testable commands with syntax and diagnostic use cases       |
 | [Routing and Switching Reference](Cheat_Sheets/Routing_and_Switching_Reference.md) | Domain 2 quick compare: routing protocols, VLAN/trunk/STP, VXLAN |
-| [Troubleshooting Flow Reference](Cheat_Sheets/Troubleshooting_Flow_Reference.md) | Domain 5 symptom-first triage flow and fix mapping |
+| [Troubleshooting Flow Reference](Cheat_Sheets/Troubleshooting_Flow_Reference.md)   | Domain 5 symptom-first triage flow and fix mapping               |
 
 ---
 
@@ -266,14 +266,14 @@ Quick-reference documents designed for rapid review sessions and last-minute cra
 
 ## Labs
 
-| Lab                                                                    | Skills Practiced                                       | Tools Required                  |
-| ---------------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------- |
-| [Lab 01: Home Lab Setup](Labs/Lab_01_Home_Lab_Setup.md)                | VirtualBox setup, VM creation, Packet Tracer install   | VirtualBox, Cisco Packet Tracer |
-| [Lab 02: VLAN & Trunking](Labs/Lab_02_VLAN_and_Trunking.md)            | VLAN creation, trunk ports, inter-VLAN routing         | Cisco Packet Tracer             |
-| [Lab 03: DHCP & DNS](Labs/Lab_03_DHCP_and_DNS_Configuration.md)        | DHCP pools, DNS records (A, AAAA, MX, CNAME), nslookup | VirtualBox or Packet Tracer     |
-| [Lab 04: CLI Diagnostics](Labs/Lab_04_CLI_Diagnostic_Drills.md)        | ping, tracert, netstat, arp, ipconfig, nslookup        | Any OS terminal                 |
-| [Lab 05: Wireless AP Config](Labs/Lab_05_Wireless_AP_Configuration.md) | SSID, WPA3, channel selection, AP hardening            | Cisco Packet Tracer             |
-| [Lab 06: Security ACL & Segmentation](Labs/Lab_06_Security_ACL_and_Segmentation.md) | Standard/extended ACLs, segmentation validation, least privilege | Cisco Packet Tracer |
+| Lab                                                                                 | Skills Practiced                                                 | Tools Required                  |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------- |
+| [Lab 01: Home Lab Setup](Labs/Lab_01_Home_Lab_Setup.md)                             | VirtualBox setup, VM creation, Packet Tracer install             | VirtualBox, Cisco Packet Tracer |
+| [Lab 02: VLAN & Trunking](Labs/Lab_02_VLAN_and_Trunking.md)                         | VLAN creation, trunk ports, inter-VLAN routing                   | Cisco Packet Tracer             |
+| [Lab 03: DHCP & DNS](Labs/Lab_03_DHCP_and_DNS_Configuration.md)                     | DHCP pools, DNS records (A, AAAA, MX, CNAME), nslookup           | VirtualBox or Packet Tracer     |
+| [Lab 04: CLI Diagnostics](Labs/Lab_04_CLI_Diagnostic_Drills.md)                     | ping, tracert, netstat, arp, ipconfig, nslookup                  | Any OS terminal                 |
+| [Lab 05: Wireless AP Config](Labs/Lab_05_Wireless_AP_Configuration.md)              | SSID, WPA3, channel selection, AP hardening                      | Cisco Packet Tracer             |
+| [Lab 06: Security ACL & Segmentation](Labs/Lab_06_Security_ACL_and_Segmentation.md) | Standard/extended ACLs, segmentation validation, least privilege | Cisco Packet Tracer             |
 
 ---
 

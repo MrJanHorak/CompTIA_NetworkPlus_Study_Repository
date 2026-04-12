@@ -6,32 +6,32 @@
 
 ## Routing Protocol Quick Compare
 
-| Protocol | Type | Metric | Typical Use | Key Note |
-| --- | --- | --- | --- | --- |
-| RIP | Distance vector | Hop count | Small/legacy networks | Max 15 hops |
-| OSPF | Link state | Cost (bandwidth) | Enterprise internal routing | Fast convergence, Area 0 backbone |
-| EIGRP | Advanced distance vector | Bandwidth + delay | Cisco-heavy environments | DUAL algorithm |
-| BGP | Path vector | Path attributes | Internet/inter-AS routing | Uses TCP 179 |
+| Protocol | Type                     | Metric            | Typical Use                 | Key Note                          |
+| -------- | ------------------------ | ----------------- | --------------------------- | --------------------------------- |
+| RIP      | Distance vector          | Hop count         | Small/legacy networks       | Max 15 hops                       |
+| OSPF     | Link state               | Cost (bandwidth)  | Enterprise internal routing | Fast convergence, Area 0 backbone |
+| EIGRP    | Advanced distance vector | Bandwidth + delay | Cisco-heavy environments    | DUAL algorithm                    |
+| BGP      | Path vector              | Path attributes   | Internet/inter-AS routing   | Uses TCP 179                      |
 
 ---
 
 ## Switching Essentials
 
-| Concept | Purpose | Key Commands |
-| --- | --- | --- |
-| VLAN | Segmentation at Layer 2 | `show vlan brief` |
-| Trunking (802.1Q) | Carry multiple VLANs on one link | `show interfaces trunk` |
-| STP | Prevent Layer 2 loops | `show spanning-tree` |
-| Port Security | Restrict MAC behavior on access ports | `show port-security` |
+| Concept           | Purpose                               | Key Commands            |
+| ----------------- | ------------------------------------- | ----------------------- |
+| VLAN              | Segmentation at Layer 2               | `show vlan brief`       |
+| Trunking (802.1Q) | Carry multiple VLANs on one link      | `show interfaces trunk` |
+| STP               | Prevent Layer 2 loops                 | `show spanning-tree`    |
+| Port Security     | Restrict MAC behavior on access ports | `show port-security`    |
 
 ---
 
 ## VXLAN (N10-009 Priority)
 
-| Technology | Identifier Space | Encapsulation | Transport | Primary Use |
-| --- | --- | --- | --- | --- |
-| VLAN | 12-bit (4096 max) | 802.1Q tag | Layer 2 domain | Campus segmentation |
-| VXLAN | 24-bit VNI (16M+) | UDP 4789 | Layer 2 over Layer 3 | Data center multi-tenancy and overlay networking |
+| Technology | Identifier Space  | Encapsulation | Transport            | Primary Use                                      |
+| ---------- | ----------------- | ------------- | -------------------- | ------------------------------------------------ |
+| VLAN       | 12-bit (4096 max) | 802.1Q tag    | Layer 2 domain       | Campus segmentation                              |
+| VXLAN      | 24-bit VNI (16M+) | UDP 4789      | Layer 2 over Layer 3 | Data center multi-tenancy and overlay networking |
 
 Why it matters: VXLAN solves VLAN scale limits and enables stretched Layer 2 segments across routed networks.
 

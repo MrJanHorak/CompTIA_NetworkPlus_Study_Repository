@@ -27,14 +27,14 @@
 
 ## Lab List
 
-| Lab                                            | Title                           | Domain Alignment            | Estimated Time |
-| ---------------------------------------------- | ------------------------------- | --------------------------- | -------------- |
-| [Lab 01](Lab_01_Home_Lab_Setup.md)             | Home Lab Setup                  | All domains                 | 30–60 min      |
-| [Lab 02](Lab_02_VLAN_and_Trunking.md)          | VLAN and Trunking Configuration | Domain 2 — Switching        | 45–60 min      |
-| [Lab 03](Lab_03_DHCP_and_DNS_Configuration.md) | DHCP and DNS Configuration      | Domain 1 — Network Services | 45–60 min      |
-| [Lab 04](Lab_04_CLI_Diagnostic_Drills.md)      | CLI Diagnostic Drills           | Domain 5 — Troubleshooting  | 60–90 min      |
-| [Lab 05](Lab_05_Wireless_AP_Configuration.md)  | Wireless AP Configuration       | Domain 2 — Wireless         | 45–60 min      |
-| [Lab 06](Lab_06_Security_ACL_and_Segmentation.md) | Security ACL and Segmentation | Domain 4 — Security         | 60–90 min      |
+| Lab                                               | Title                           | Domain Alignment            | Estimated Time |
+| ------------------------------------------------- | ------------------------------- | --------------------------- | -------------- |
+| [Lab 01](Lab_01_Home_Lab_Setup.md)                | Home Lab Setup                  | All domains                 | 30–60 min      |
+| [Lab 02](Lab_02_VLAN_and_Trunking.md)             | VLAN and Trunking Configuration | Domain 2 — Switching        | 45–60 min      |
+| [Lab 03](Lab_03_DHCP_and_DNS_Configuration.md)    | DHCP and DNS Configuration      | Domain 1 — Network Services | 45–60 min      |
+| [Lab 04](Lab_04_CLI_Diagnostic_Drills.md)         | CLI Diagnostic Drills           | Domain 5 — Troubleshooting  | 60–90 min      |
+| [Lab 05](Lab_05_Wireless_AP_Configuration.md)     | Wireless AP Configuration       | Domain 2 — Wireless         | 45–60 min      |
+| [Lab 06](Lab_06_Security_ACL_and_Segmentation.md) | Security ACL and Segmentation   | Domain 4 — Security         | 60–90 min      |
 
 ---
 
