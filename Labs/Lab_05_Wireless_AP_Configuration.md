@@ -270,4 +270,4 @@ Work through the Scenario C troubleshooting using the methodology from Lab 04.
 
 ---
 
-Previous: [Lab 04 — CLI Diagnostic Drills](Lab_04_CLI_Diagnostic_Drills.md) | Back: [Labs README](README.md)
+Previous: [Lab 04 — CLI Diagnostic Drills](Lab_04_CLI_Diagnostic_Drills.md) | Next: [Lab 06 — Security ACL and Segmentation](Lab_06_Security_ACL_and_Segmentation.md)

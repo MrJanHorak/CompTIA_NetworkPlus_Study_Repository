@@ -166,7 +166,8 @@ Network+ Resources/
     ├── Lab_03_DHCP_and_DNS_Configuration.md
     ├── Lab_04_CLI_Diagnostic_Drills.md
    ├── Lab_05_Wireless_AP_Configuration.md
-   └── Lab_06_Security_ACL_and_Segmentation.md
+   ├── Lab_06_Security_ACL_and_Segmentation.md
+   └── Lab_07_SNMP_Monitoring.md
 ```
 
 ---
