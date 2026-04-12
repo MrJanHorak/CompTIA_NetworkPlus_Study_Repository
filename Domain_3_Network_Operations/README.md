@@ -21,6 +21,7 @@ Network Operations covers the policies, tools, and procedures that keep a networ
 - **Connect monitoring tools to specific protocols.** SNMP = device stats; NetFlow = traffic flow data; Syslog = event logs.
 - **Know the RTO and RPO definitions precisely.** These terms appear in multiple-choice questions and easy points are lost by confusing them.
 - **Understand VPN types in context.** Remote access VPN vs site-to-site VPN is a common scenario question.
+- **Integrate spaced review checkpoints.** Use the [60-Day Study Plan](../Resources/60_Day_Study_Plan.md) instead of one-pass reading.
 
 ---
 

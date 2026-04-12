@@ -22,6 +22,8 @@ This domain focuses on the practical configuration and deployment of network tec
 - **Practice VLANs in Packet Tracer.** Inter-VLAN routing and trunking are high-frequency PBQ topics. Hands-on practice makes these click.
 - **Know your wireless standards table cold.** 802.11ac vs 802.11ax differences in frequency, speed, and technology appear in multiple choice questions regularly.
 - **Understand the cable coloring tables.** T568A vs T568B shows up in drag-and-drop and identification questions.
+- **Review Domain 2 at a glance.** Use the [Routing and Switching Reference](../Cheat_Sheets/Routing_and_Switching_Reference.md) for rapid refreshes, including VXLAN.
+- **Time-box this domain in your prep plan.** Follow the [60-Day Study Plan](../Resources/60_Day_Study_Plan.md) checkpoints for this phase.
 
 ---
 

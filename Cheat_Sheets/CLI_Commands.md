@@ -148,4 +148,26 @@ nmap -p [port] [host]
 
 ---
 
+## Syslog and SNMP Quick Memory Aids
+
+- Syslog uses UDP 514 by default
+- SNMP polling uses UDP 161 and traps use UDP 162
+
+Syslog severity levels (0 to 7):
+
+```text
+0 Emergency
+1 Alert
+2 Critical
+3 Error
+4 Warning
+5 Notice
+6 Informational
+7 Debug
+```
+
+Mnemonic: Every Awful Comedian Eats Weird Nasty Inedible Donuts
+
+---
+
 _See [Domain 5.2 — CLI Diagnostic Tools](../Domain_5_Network_Troubleshooting/5.2_CLI_Diagnostic_Tools.md) for full command reference with output interpretation._

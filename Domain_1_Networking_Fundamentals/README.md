@@ -23,6 +23,7 @@ This domain establishes the foundational vocabulary and mental models that all o
 - **Master the OSI model first.** Every domain refers to it. Know the layer, PDU, and primary devices for each layer cold before moving on.
 - **Use the subnetting cheat sheet.** Write the CIDR table from memory at the start of each study session until it becomes automatic.
 - **Group protocols by function.** Do not memorize ports in numerical order — group them by category (remote access, file transfer, email, etc.) for better recall.
+- **Anchor this domain to the timeline.** Use the [60-Day Study Plan](../Resources/60_Day_Study_Plan.md) to schedule repeats and retention checks.
 
 ---
 

@@ -11,7 +11,7 @@ Thank you for taking the time to contribute. This repository is a community effo
 - **Create flashcard decks** — Export Anki or Quizlet decks and share them in `Resources/Flashcards/`
 - **Write lab guides** — Step-by-step exercises that reinforce specific exam objectives
 - **Improve clarity** — Simplify explanations, add examples, or improve formatting
-- **Share success stories** — Submit an "I Passed" report describing what resources and strategies helped you
+- **Share success stories** — Submit an "I Passed" report in `Resources/I_Passed/` describing what resources and strategies helped you
 
 ---
 

@@ -144,13 +144,18 @@ Network+ Resources/
 │   ├── Subnetting_Reference.md
 │   ├── Wireless_Standards.md
 │   ├── Cabling_Reference.md
-│   └── CLI_Commands.md
+│   ├── CLI_Commands.md
+│   ├── Routing_and_Switching_Reference.md
+│   └── Troubleshooting_Flow_Reference.md
 │
 ├── Resources/                                  ← Learning tools and external links
+│   ├── README.md
 │   ├── Study_Strategies.md
 │   ├── Recommended_Resources.md
 │   ├── 60_Day_Study_Plan.md
 │   ├── PBQ_Strategies.md
+│   ├── I_Passed/
+│   │   └── README.md
 │   └── Flashcards/
 │       └── README.md
 │
@@ -160,7 +165,8 @@ Network+ Resources/
     ├── Lab_02_VLAN_and_Trunking.md
     ├── Lab_03_DHCP_and_DNS_Configuration.md
     ├── Lab_04_CLI_Diagnostic_Drills.md
-    └── Lab_05_Wireless_AP_Configuration.md
+   ├── Lab_05_Wireless_AP_Configuration.md
+   └── Lab_06_Security_ACL_and_Segmentation.md
 ```
 
 ---
@@ -240,6 +246,8 @@ Quick-reference documents designed for rapid review sessions and last-minute cra
 | [Wireless Standards](Cheat_Sheets/Wireless_Standards.md)     | 802.11 standards, frequency bands, channels, security protocols |
 | [Cabling Reference](Cheat_Sheets/Cabling_Reference.md)       | T568A/B pinouts, cable categories, fiber types, connectors      |
 | [CLI Commands](Cheat_Sheets/CLI_Commands.md)                 | All testable commands with syntax and diagnostic use cases      |
+| [Routing and Switching Reference](Cheat_Sheets/Routing_and_Switching_Reference.md) | Domain 2 quick compare: routing protocols, VLAN/trunk/STP, VXLAN |
+| [Troubleshooting Flow Reference](Cheat_Sheets/Troubleshooting_Flow_Reference.md) | Domain 5 symptom-first triage flow and fix mapping |
 
 ---
 
@@ -252,6 +260,7 @@ Quick-reference documents designed for rapid review sessions and last-minute cra
 | [60-Day Study Plan](Resources/60_Day_Study_Plan.md)         | Day-by-day structured roadmap for exam preparation             |
 | [PBQ Strategies](Resources/PBQ_Strategies.md)               | Tactics for Performance-Based Questions; common PBQ archetypes |
 | [Flashcard Guide](Resources/Flashcards/README.md)           | How to build and use Anki/Quizlet decks for Network+           |
+| [I Passed Submissions](Resources/I_Passed/README.md)        | Community pass reports with practical exam-day lessons         |
 
 ---
 
@@ -264,6 +273,7 @@ Quick-reference documents designed for rapid review sessions and last-minute cra
 | [Lab 03: DHCP & DNS](Labs/Lab_03_DHCP_and_DNS_Configuration.md)        | DHCP pools, DNS records (A, AAAA, MX, CNAME), nslookup | VirtualBox or Packet Tracer     |
 | [Lab 04: CLI Diagnostics](Labs/Lab_04_CLI_Diagnostic_Drills.md)        | ping, tracert, netstat, arp, ipconfig, nslookup        | Any OS terminal                 |
 | [Lab 05: Wireless AP Config](Labs/Lab_05_Wireless_AP_Configuration.md) | SSID, WPA3, channel selection, AP hardening            | Cisco Packet Tracer             |
+| [Lab 06: Security ACL & Segmentation](Labs/Lab_06_Security_ACL_and_Segmentation.md) | Standard/extended ACLs, segmentation validation, least privilege | Cisco Packet Tracer |
 
 ---
 

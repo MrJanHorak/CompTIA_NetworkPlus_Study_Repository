@@ -21,6 +21,8 @@ Network Troubleshooting is the core skill that the N10-009 exam tests most heavi
 - **Practice CLI tools in a real terminal.** Run `ping`, `tracert`, `netstat`, `ipconfig /all`, and `nslookup` against real targets until you can interpret the output instantly.
 - **Learn to read a tracert output.** The point where the path ends is usually the failure point — knowing what each hop represents determines your fix.
 - **The methodology is worth points.** Even if you don't know the technical fix, correctly identifying the troubleshooting step in a scenario question earns credit.
+- **Use the rapid triage card daily.** Drill [Troubleshooting Flow Reference](../Cheat_Sheets/Troubleshooting_Flow_Reference.md) to speed up scenario elimination.
+- **Weight your study hours toward this domain.** Domain 5 is 24%; map your review blocks with the [60-Day Study Plan](../Resources/60_Day_Study_Plan.md).
 
 ---
 

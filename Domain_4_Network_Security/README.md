@@ -21,6 +21,8 @@ Network Security covers the threats, defenses, and secure architectures that pro
 - **Understand the _why_ behind each defense.** Questions describe a network scenario and ask you to identify the correct defensive control. Knowing the attack helps you choose the right defense.
 - **Know your firewall types.** Stateless vs stateful vs NGFW is a very common exam question.
 - **ZTA and SASE are N10-009 additions.** These were not heavily tested on N10-008. Expect questions that contrast Zero Trust with traditional perimeter security.
+- **Practice policy enforcement hands-on.** Complete [Lab 06 — Security ACL and Segmentation](../Labs/Lab_06_Security_ACL_and_Segmentation.md).
+- **Schedule this domain into your review cycle.** Follow the [60-Day Study Plan](../Resources/60_Day_Study_Plan.md).
 
 ---
 
